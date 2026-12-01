@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conóceme | Mi presentación</title>
+  <meta name="description" content="Sitio de presentación personal: quién soy, qué hago y qué habilidades tengo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="theme-conoceme" data-page="conoceme">
+  <!-- Pantalla de carga (spinner 1.5 s) -->
+  <div id="loader" class="loader" role="status" aria-label="Cargando">
+    <div class="spinner"></div>
+    <p>Cargando</p>
+  </div>
+
+  <!-- Fondo: degradé vertical (body) + patrón + luces + formas (las arma js/main.js) + grano -->
+  <div class="bg" aria-hidden="true">
+    <div class="bg-pattern"></div>
+    <div class="bg-blob b1"></div>
+    <div class="bg-blob b2"></div>
+    <div class="bg-shapes" id="bg-shapes"></div>
+    <div class="bg-grain"></div>
+  </div>
+
+  <header id="site-nav"></header>
+  <main id="content" class="container"></main>
+  <footer id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

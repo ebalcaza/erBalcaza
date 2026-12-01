@@ -1,0 +1,8 @@
+colores:
++negro, azul, verde, gris, marron, dorado y puedes agregar uno mas a eleccion.
++vas a usar varios tonos de los colores que vamos a usar.
++los colores del fondo tambien deben ser degrades, y el angulo de division debera ser aleatorio,
+tambien no podra tener mas de 2 divisiones.
++usa fondos radiales tambien.
+
+

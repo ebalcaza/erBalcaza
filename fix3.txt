@@ -1,0 +1,2 @@
++para los fondos de pantalla vas a crear un degrade vertical, donde el
+color mas brillante ira arriba y el mas opaco abajo, generalmente teerminara en negro para dar un efecto de profundidad.
